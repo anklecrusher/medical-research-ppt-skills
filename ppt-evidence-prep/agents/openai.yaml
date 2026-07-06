@@ -1,0 +1,6 @@
+interface:
+  display_name: "PPT Evidence Prep"
+  short_description: "Prepare evidence-linked PPT outlines."
+  default_prompt: "Use $ppt-evidence-prep to collect sources, extract quotes and screenshots, and write an evidence-linked PPT outline."
+policy:
+  allow_implicit_invocation: true

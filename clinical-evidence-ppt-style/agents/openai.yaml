@@ -1,0 +1,6 @@
+interface:
+  display_name: "Clinical Evidence PPT Style"
+  short_description: "Clinical evidence-driven PPT style with manual crop briefs and native tables."
+  default_prompt: "Use $clinical-evidence-ppt-style to create or revise a clinical evidence PPT in the user's preferred quote-screenshot style, using manual crop briefs when source evidence still needs second-pass trimming."
+policy:
+  allow_implicit_invocation: true
